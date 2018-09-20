@@ -8,4 +8,11 @@
 > npm cache clean -f &&\
 > npm install -g n &&\
 > n stable
+
+sudo docker build -t apprtc .
+sudo docker run -p 80:80 -ti apprtc bash
+
+git clone https://github.com/muaz-khan/RTCMultiConnection.git ./
+npm install --production
+node server --port=9001
 -------------------------------------------------
